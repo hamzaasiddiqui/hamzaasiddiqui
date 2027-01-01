@@ -36,10 +36,11 @@ Visit my portfolio: https://hamzasiddiqui.vercel.app/
 
 ### What I reach for
 
-**Frontend** &nbsp; TypeScript, React, Next.js, React Native<br/>
-**Backend** &nbsp; Node.js, NestJS, Python, FastAPI<br/>
-**Data** &nbsp; PostgreSQL, Supabase, MongoDB<br/>
-**AI and infrastructure** &nbsp; OpenAI, LangChain, AWS, Docker, Terraform
+**Core:** &nbsp; C, C++, JavaScript, TypeScript, Python<br/>
+**Frontend:** &nbsp; React, Next.js, React Native, Angular.js<br/>
+**Backend:** &nbsp; Node.js, Express.js, NestJS, FastAPI, Flask<br/>
+**Data:** &nbsp; PostgreSQL, MySQL, Supabase, MongoDB, Redis, LlamaIndex, ChromaDB<br/>
+**AI and infrastructure:** &nbsp; OpenAI, Ollama, OpenRouter, LangChain, Claude Code, Codex, AWS, GCP, Docker, Terraform
 
 ---
 

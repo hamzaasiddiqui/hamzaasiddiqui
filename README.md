@@ -32,7 +32,7 @@ The obvious choice was recording WebM/Opus. It doesn't work, because you can't s
 
 ### Also worth a look
 
-**Visit my portfolio: (https://hamzasiddiqui.vercel.app/)
+Visit my portfolio: https://hamzasiddiqui.vercel.app/
 
 ### What I reach for
 
